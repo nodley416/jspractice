@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JSpractice</title>
+<meta charset="utf-8">
+<meta name="description" content="Messing around with javascript">
+<link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body>
+<header>Java Script Practice</header>
+
+<p>Testing scripts</p>
+<p id="greeting"></p>
+<script>
+const time = new Date().getHours();
+let greeting;
+if (time < 10) {
+	greeting = "Good morning";
+} else if (time < 20) {
+	greeting = "Good day";
+} else {
+	greeting = "Good evening";
+}
+
+document.getElementById("greeting").innerHTML = greeting;
+</script>
+
+<script>
+var current= new Date()
+var day_night=current.getHours()
+if (day_night<=16)
+document.write("<img class='timepic' src='images/lightmode.jpg'>")
+else
+document.write("<img class='timepic' src='images/darkmode.jpg'>")
+</script>
+
+<footer>
+<p>This page was created by Ryan &copy; 2026</p>
+</footer>
+
+</body>
+</html>
